@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Online Shopping - Home</title>
+</head>
+
+<body style="text-align: center;">
+
+    <h1>Online Shopping System</h1> 
+
+    <nav style="margin-bottom: 20px;">
+        <ul style="list-style: none; padding: 0;">
+            <li style="display: inline; margin: 0 15px;"><a href="signin.html">Sign In</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="index.html">Home</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="cart.html">Add to Cart</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="location.html">Store Location</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="form.html">Purchase Form</a></li>
+        </ul>
+    </nav>
+
+    <h2>Available Products</h2>
+    <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+        <div>
+            <a href="product-computer.html">
+                <img src="computer.jpg" alt="Computer" width="200" height="200"><br>
+                <strong>Computer</strong>
+            </a>
+        </div>
+        <div>
+            <a href="product-phone.html">
+                <img src="phone.jpg" alt="Phone" width="200" height="200"><br>
+                <strong>Phone</strong>
+            </a>
+        </div>
+        <div>
+            <a href="product-coffee.html">
+                <img src="coffee.jpg" alt="Coffee" width="200" height="200"><br>
+                <strong>Coffee</strong>
+            </a>
+        </div>
+    </div>
+
+
+
+    <map name="workmap">
+        <area shape="rect" coords="34,44,270,350" alt="Computer" href="product-computer.html">
+        <area shape="poly" coords="290,172,292,245,333,250,330,170" alt="Phone" href="product-phone.html">
+        <area shape="circle" coords="337,300,44" alt="Coffee" href="product-coffee.html">
+
+    </map>
+
+    <h2 style="margin-top: 40px;">Product Demo Video</h2>
+    <video width="500" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2 style="margin-top: 40px;">Feedback from customers</h2>
+    <audio controls>
+        <source src="sample1.mp3" type="audio/mp3">
+        Your browser does not support the video tag.
+    </audio>
+</body>
+
+</html>

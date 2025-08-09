@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add to Cart</title>
+</head>
+
+<body style="text-align: center;">
+
+    <h1>Add Products to Cart</h1>
+
+    <nav style="margin-bottom: 20px;">
+        <ul style="list-style: none; padding: 0;">
+            <li style="display: inline; margin: 0 15px;"><a href="signin.html">Sign In</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="index.html">Home</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="cart.html">Add to Cart</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="location.html">Store Location</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="form.html">Purchase Form</a></li>
+        </ul>
+    </nav>
+
+    <div id="products" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+        <div>
+            <img src="computer.jpg" alt="Computer" width="150" height="150"><br>
+            <strong>Computer</strong><br>
+            <button onclick="addToCart('computer.jpg', 'Computer')">Add</button>
+        </div>
+        <div>
+            <img src="phone.jpg" alt="Phone" width="150" height="150"><br>
+            <strong>Phone</strong><br>
+            <button onclick="addToCart('phone.jpg', 'Phone')">Add</button>
+        </div>
+        <div>
+            <img src="coffee.jpg" alt="Coffee" width="150" height="150"><br>
+            <strong>Coffee</strong><br>
+            <button onclick="addToCart('coffee.jpg', 'Coffee')">Add</button>
+        </div>
+    </div>
+
+    <h2 style="margin-top: 40px;">Cart</h2>
+    <div id="cart"
+        style="margin: 0 auto; border: 2px dashed green; width: 300px; min-height: 200px; padding: 10px; background-color: #f9f9f9;">
+        <p style="color: gray;">Cart items will appear here</p>
+    </div>
+
+    <script>
+        function addToCart(imageSrc, name) {
+            const cart = document.getElementById("cart");
+
+            const itemDiv = document.createElement("div");
+            itemDiv.style.margin = "10px 0";
+
+            const img = document.createElement("img");
+            img.src = imageSrc;
+            img.alt = name;
+            img.width = 100;
+
+            const label = document.createElement("p");
+            label.textContent = name;
+
+            itemDiv.appendChild(img);
+            itemDiv.appendChild(label);
+
+            cart.appendChild(itemDiv);
+        }
+    </script>
+
+</body>
+
+</html>

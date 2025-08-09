@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Store Location</title>
+</head>
+
+<body style="text-align: center;">
+    <h1>Store Locator</h1>
+
+    <nav style="margin-bottom: 20px;">
+        <ul style="list-style: none; padding: 0;">
+            <li style="display: inline; margin: 0 15px;"><a href="signin.html">Sign In</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="index.html">Home</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="cart.html">Add to Cart</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="location.html">Store Location</a></li>
+            <li style="display: inline; margin: 0 15px;"><a href="form.html">Purchase Form</a></li>
+        </ul>
+    </nav>
+
+    <p>Click the button to get your location:</p>
+    <button onclick="getLocation()">Get Location</button>
+    <div id="demo"></div>
+    <div id="map" style="margin-top: 20px;"></div>
+
+    <script>
+        function getLocation() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(showPosition);
+            } else {
+                document.getElementById("demo").innerHTML = "Geolocation is not supported by this browser.";
+            }
+        }
+
+        function showPosition(position) {
+            var lat = position.coords.latitude;
+            var lon = position.coords.longitude;
+            document.getElementById("demo").innerHTML = "Latitude: " + lat +
+                "<br>Longitude: " + lon;
+
+            document.getElementById("map").innerHTML =
+                `<iframe width="80%" height="300"
+                    src="https://maps.google.com/maps?q=${lat},${lon}&z=15&output=embed"
+                    frameborder="0" style="border:0;" allowfullscreen>
+                </iframe>`;
+        }
+    </script>
+</body>
+
+</html>
